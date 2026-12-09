@@ -6,7 +6,7 @@ const categoryColors = {
   glass: '#59d5a5',
   metal: '#9aa8a0',
   paper: '#c5f38b',
-  plastic: '#48bd78',
+  plastic: '#48bd78', 
   trash: '#f0b970',  
 }
 
