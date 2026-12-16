@@ -10,7 +10,7 @@ const categoryColors = {
   trash: '#f0b970',  
 }
 
-function Icon({ name, size = 18 }) {
+function Icon({ name, size = 18 }) {  
   const paths = {
     overview: <><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /></>,
     scan: <><path d="M7 3H5a2 2 0 0 0-2 2v2m14-4h2a2 2 0 0 1 2 2v2M3 17v2a2 2 0 0 0 2 2h2m14-4v2a2 2 0 0 1-2 2h-2" /><path d="M7 12h10M12 7v10" /></>,
