@@ -5,9 +5,9 @@ const categoryColors = {
   cardboard: '#a6d86e',
   glass: '#59d5a5',
   metal: '#9aa8a0',
-  paper: '#c5f38b',
+  paper: '#c5f38b', 
   plastic: '#48bd78', 
-  trash: '#f0b970',  
+  trash: '#f0b970',   
 }
 
 function Icon({ name, size = 18 }) {  
