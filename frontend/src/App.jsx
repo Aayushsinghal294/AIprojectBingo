@@ -8,7 +8,7 @@ const categoryColors = {
   paper: '#c5f38b', 
   plastic: '#48bd78', 
   trash: '#f0b970',   
-}
+} 
 
 function Icon({ name, size = 18 }) {  
   const paths = {
