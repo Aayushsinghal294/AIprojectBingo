@@ -66,7 +66,7 @@ function ScoreBar({ label, value, color, detail }) {
       </div>
     </div>
   )
-}
+}   
 
 function App() {
   const fileInput = useRef(null)
